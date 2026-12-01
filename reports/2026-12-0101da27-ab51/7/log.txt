@@ -1,0 +1,12 @@
+[watch] working dir: /tmp/tmp.IZ88iYG68c/watch-i9drmuvy
+[watch] checking metadata/captions via yt-dlp…
+[watch] captions unavailable: yt-dlp failed (exit 1): WARNING: [Instagram] Dfte5YGiiBb: Instagram API is not granting access
+ERROR: [Instagram] Dfte5YGiiBb: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+Check the original error and update the owning yt-dlp package if needed.
+[watch] downloading media…
+[watch] yt-dlp failed (exit 1): WARNING: [Instagram] Dfte5YGiiBb: Instagram API is not granting access
+ERROR: [Instagram] Dfte5YGiiBb: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+Check the original error and update the owning yt-dlp package if needed.
+[watch] Media unavailable: yt-dlp failed (exit 1): WARNING: [Instagram] Dfte5YGiiBb: Instagram API is not granting access
+ERROR: [Instagram] Dfte5YGiiBb: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+Check the original error and update the owning yt-dlp package if needed.
